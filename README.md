@@ -8,24 +8,22 @@ Entry for the make.fun competition `u-ronigrv-the-funniest-gym-excuse-59c7324c`.
 
 ## What it does
 
-`main.ts` (Node 22, stdlib only, deterministic — no network, no randomness,
-no input) writes exactly one original one-line joke to `/output/entry.txt`,
-with a built-in self-check that the line is 1–200 characters, a single line,
-and not only white space.
+`main.ts` is a small Node 22 program using only the standard library. It is deterministic, uses no network, no randomness, and no input, and writes exactly one original one-line joke to `/output/entry.txt`. A built-in self-check verifies the line is a single non-empty line within the competition's 1–200 character limit before writing.
 
 ## The joke
 
 > I would go to the gym, but my legs filed a formal complaint about yesterday's stairs, and HR says no workouts until the investigation closes. Justice is slow.
 
-Setup: I would go to the gym. Payoff: my legs filed an HR complaint about the stairs, and justice is slow.
+Setup: a willing gym-goer whose legs have filed a formal complaint about yesterday's stairs. Payoff: HR has frozen all workouts until the investigation closes, and justice — like the gym trip — is slow.
 
 ## Run
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
+
+This writes the joke to `/output/entry.txt` and prints its character count.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see LICENSE.
